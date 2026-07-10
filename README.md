@@ -19,7 +19,7 @@ Porque ayuda a React a identificar cada elemento de la lista y optimizar el rend
 `useState` permite manejar valores dinámicos dentro de un componente. En mi aplicación lo usé en el componente `Contador` para incrementar y decrementar un número en pantalla.
 
 **d) Enlace al repositorio**  
-[GitHub Repo]()
+[GitHub Repo](https://github.com/WilverAFS/t3_act5_react)
 
 **e) Enlace al proyecto desplegado**  
-[GitHub Pages]()
+[GitHub Pages](https://wilverafs.github.io/t3_act5_react/)
